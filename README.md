@@ -1,6 +1,6 @@
 # Red Aurora — Data Structures and Algorithms
 
-An undergraduate programming project applying data structures and algorithms to the Red Aurora dataset, with implementations in Python and R.
+An undergraduate programming project applying data structures and algorithms to the Red Aurora dataset, with implementations in R and Python.
 
 ## Contents
 
@@ -12,6 +12,21 @@ An undergraduate programming project applying data structures and algorithms to 
 The exercise structure and data loaders were supplied as part of the course. The implementations identified as mine in the scripts were completed by me. In Block 3, functions explicitly marked as given are course-provided.
 
 ## Requirements
+
+### R
+
+Block 1 uses base R. Blocks 2 and 3 require additional packages:
+
+- Block 2: `igraph`, `collections`
+- Block 3: `readr`, `DBI`, `RSQLite`, `terra`
+
+Install any missing packages from the R console with `install.packages("package_name")`.
+
+Run each R script with the repository root as the working directory, for example:
+
+```r
+source("practice_block_1.R")
+```
 
 ### Python
 
@@ -30,20 +45,6 @@ Run the Python implementation from the repository root:
 python practice_block_1.py
 ```
 
-### R
-
-Block 1 uses base R. Blocks 2 and 3 require additional packages:
-
-- Block 2: `igraph`, `collections`
-- Block 3: `readr`, `DBI`, `RSQLite`, `terra`
-
-Install any missing packages from the R console with `install.packages("package_name")`.
-
-Run each R script with the repository root as the working directory, for example:
-
-```r
-source("practice_block_1.R")
-```
 
 ## Dataset
 
@@ -53,4 +54,4 @@ The optional elevation-raster exercise in Block 3 looks for `madrid_dem.tif` ins
 
 ## Notes
 
-This repository documents selected coursework and my implementations. It is not presented as a production-ready software package. The dataset is included with the course instructor's permission for publication in this repository.
+This repository documents selected coursework and my implementations. It is not presented as a production-ready software package.
