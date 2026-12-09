@@ -1,0 +1,11 @@
+location_id,name,type,x_km,y_km,capacity
+L01,Central Depot,depot,0,0,40
+L02,North Hospital,hospital,1,6,18
+L03,East Sensor,sensor,7,4,1
+L04,South Hub,depot,3,-4,25
+L05,West Laboratory,laboratory,-5,1,12
+L06,University Campus,campus,2,2,30
+L07,Rural Sensor,sensor,9,8,1
+L08,Emergency Centre,hospital,-2,5,14
+L09,Energy Station,station,6,-2,10
+L10,Mountain Sensor,sensor,-6,7,1

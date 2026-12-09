@@ -1,0 +1,16 @@
+measurement_id,time_min,location_id,variable,value,unit,quality
+M001,0,L03,temperature,18.4,C,ok
+M002,0,L07,temperature,12.1,C,ok
+M003,0,L10,temperature,8.7,C,ok
+M004,10,L03,temperature,18.9,C,ok
+M005,10,L07,temperature,12.0,C,ok
+M006,10,L10,temperature,8.5,C,ok
+M007,20,L03,temperature,19.5,C,ok
+M008,20,L07,temperature,11.8,C,suspect
+M009,20,L10,temperature,8.2,C,ok
+M010,30,L03,temperature,20.2,C,ok
+M011,30,L07,temperature,11.6,C,ok
+M012,30,L10,temperature,8.0,C,ok
+M013,40,L03,temperature,20.7,C,ok
+M014,40,L07,temperature,11.5,C,ok
+M015,40,L10,temperature,7.8,C,missing

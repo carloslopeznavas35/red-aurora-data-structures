@@ -1,0 +1,20 @@
+{
+  "dataset": "Red Aurora",
+  "version": "1.0",
+  "license": "CC0-1.0",
+  "synthetic": true,
+  "coordinate_system": "local Cartesian coordinates in kilometres",
+  "conventions": {
+    "priority": "1 is most urgent; larger values are less urgent",
+    "connections": "undirected unless a task explicitly changes them",
+    "missing_values": "empty fields or quality=missing",
+    "dijkstra_weight": "travel_time_min; all valid weights must be non-negative"
+  },
+  "units": {
+    "distance_km": "km",
+    "travel_time_min": "min",
+    "time_min": "min from start of simulation",
+    "capacity": "domain-dependent integer capacity",
+    "risk": "dimensionless value between 0 and 1"
+  }
+}

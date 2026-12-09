@@ -1,0 +1,13 @@
+event_id,time_min,origin,destination,priority,load,event_type,status
+E001,5,L03,L05,2,4,sample_transfer,pending
+E002,8,L07,L02,1,2,medical_alert,pending
+E003,12,L01,L09,3,8,supply_delivery,pending
+E004,14,L10,L08,1,1,sensor_failure,pending
+E005,20,L04,L03,4,6,maintenance,pending
+E006,22,L06,L02,2,3,patient_transfer,pending
+E007,27,L09,L01,3,5,equipment_return,pending
+E008,31,L03,L06,2,2,data_recovery,pending
+E009,36,L05,L10,4,4,inspection,pending
+E010,40,L08,L07,1,2,emergency_supply,pending
+E011,44,L01,L04,3,10,stock_rebalance,pending
+E012,50,L02,L06,2,1,lab_sample,pending
